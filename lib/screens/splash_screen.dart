@@ -6,11 +6,13 @@ class SplashScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Center(
-        child: Text(
-          "Splash Screen",
-          style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
-        ),
+      body: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Text("Splash Screen", style: TextStyle(fontSize: 28)),
+          SizedBox(height: 20),
+          CircularProgressIndicator(),
+        ],
       ),
     );
   }
